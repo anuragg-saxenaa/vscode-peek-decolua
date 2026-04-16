@@ -1,0 +1,47 @@
+{
+  "name": "vscode-peek",
+  "displayName": "Code Peek",
+  "description": "Peek at symbol definitions inline in the editor",
+  "version": "0.0.1",
+  "publisher": "decolua",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "vscode-peek.peekDefinition",
+        "title": "Peek Definition"
+      },
+      {
+        "command": "vscode-peek.goToDefinition",
+        "title": "Go To Definition"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "vscode-peek.peekDefinition",
+        "key": "Shift+F12",
+        "mac": "Shift+F12"
+      },
+      {
+        "command": "vscode-peek.goToDefinition",
+        "key": "F12",
+        "mac": "F12"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.75.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  },
+  "license": "MIT"
+}
